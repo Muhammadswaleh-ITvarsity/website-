@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scarcity &amp; Conservation | South Africa Water Resources</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f0f8ff;
+      color: #1a2e40;
+    }
+
+    header {
+      background-color: #1a6ea8;
+      color: white;
+      padding: 20px 40px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 28px;
+      margin-bottom: 6px;
+    }
+
+    header p {
+      font-size: 14px;
+      opacity: 0.85;
+    }
+
+    nav {
+      background-color: #145a8c;
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      padding: 12px 20px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-size: 15px;
+      padding: 8px 20px;
+      border-radius: 4px;
+      background-color: #1a6ea8;
+      transition: background 0.2s;
+    }
+
+    nav a:hover, nav a.active {
+      background-color: #0e4a7a;
+    }
+
+    .main-content {
+      max-width: 960px;
+      margin: 30px auto;
+      padding: 0 30px;
+    }
+
+    .page-heading {
+      background-color: #d6eaf8;
+      border-left: 6px solid #1a6ea8;
+      border-radius: 0 8px 8px 0;
+      padding: 18px 24px;
+      margin-bottom: 30px;
+    }
+
+    .page-heading h2 {
+      font-size: 22px;
+      color: #1a6ea8;
+      margin-bottom: 5px;
+    }
+
+    .page-heading p {
+      font-size: 14px;
+      color: #555;
+    }
+
+    .section-title {
+      font-size: 20px;
+      color: #1a6ea8;
+      border-left: 5px solid #1a6ea8;
+      padding-left: 12px;
+      margin: 30px 0 15px;
+    }
+
+    .info-block {
+      background: white;
+      border: 1px solid #b3d4ec;
+      border-radius: 8px;
+      padding: 22px 25px;
+      margin-bottom: 22px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    }
+
+    .info-block h3 {
+      font-size: 17px;
+      color: #1a6ea8;
+      margin-bottom: 10px;
+    }
+
+    .info-block p {
+      font-size: 15px;
+      line-height: 1.7;
+      color: #333;
+    }
+
+    .info-block .source {
+      font-size: 12px;
+      color: #888;
+      margin-top: 10px;
+      font-style: italic;
+    }
+
+    .causes-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+      margin-bottom: 25px;
+    }
+
+    .cause-item {
+      background: white;
+      border: 1px solid #b3d4ec;
+      border-top: 4px solid #1a6ea8;
+      border-radius: 8px;
+      padding: 16px 18px;
+      flex: 1;
+      min-width: 200px;
+    }
+
+    .cause-item h4 {
+      font-size: 15px;
+      color: #1a6ea8;
+      margin-bottom: 6px;
+    }
+
+    .cause-item p {
+      font-size: 13px;
+      color: #444;
+      line-height: 1.5;
+    }
+
+    .warning-box {
+      background: #fff3cd;
+      border: 2px solid #f0ad4e;
+      border-radius: 8px;
+      padding: 20px 25px;
+      margin: 25px 0;
+    }
+
+    .warning-box h3 {
+      font-size: 16px;
+      color: #8a6d3b;
+      margin-bottom: 8px;
+    }
+
+    .warning-box p {
+      font-size: 15px;
+      line-height: 1.6;
+      color: #555;
+    }
+
+    .tips-list {
+      list-style: none;
+      padding: 0;
+    }
+
+    .tips-list li {
+      background: white;
+      border: 1px solid #b3d4ec;
+      border-left: 5px solid #27ae60;
+      border-radius: 0 6px 6px 0;
+      padding: 14px 18px;
+      margin-bottom: 10px;
+      font-size: 15px;
+      line-height: 1.5;
+      color: #333;
+    }
+
+    .tips-list li strong {
+      color: #1a6ea8;
+    }
+
+    .img-block {
+      text-align: center;
+      margin: 25px 0;
+    }
+
+    .img-block img {
+      width: 100%;
+      max-width: 680px;
+      height: 280px;
+      object-fit: cover;
+      border-radius: 8px;
+      border: 3px solid #1a6ea8;
+    }
+
+    .img-block p {
+      font-size: 13px;
+      color: #666;
+      margin-top: 8px;
+      font-style: italic;
+    }
+
+    .conclusion-box {
+      background: #1a6ea8;
+      color: white;
+      border-radius: 8px;
+      padding: 25px 28px;
+      margin: 25px 0;
+    }
+
+    .conclusion-box h3 {
+      font-size: 18px;
+      margin-bottom: 12px;
+    }
+
+    .conclusion-box p {
+      font-size: 15px;
+      line-height: 1.7;
+      margin-bottom: 10px;
+    }
+
+    .ref-list {
+      font-size: 13px;
+      line-height: 1.8;
+      color: #444;
+    }
+
+    .nav-buttons {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 35px 0 20px;
+    }
+
+    .nav-buttons a {
+      display: inline-block;
+      background-color: #1a6ea8;
+      color: white;
+      text-decoration: none;
+      padding: 12px 22px;
+      border-radius: 6px;
+      font-size: 15px;
+      transition: background 0.2s;
+    }
+
+    .nav-buttons a:hover {
+      background-color: #0e4a7a;
+    }
+
+    footer {
+      background-color: #1a2e40;
+      color: #ccc;
+      text-align: center;
+      padding: 16px;
+      font-size: 13px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Water as a Vital Resource in South Africa</h1>
+  <p>A research report by Fatimazahra Adamjee &mdash; Grade 12 CAT PAT 2026 &mdash; Qurtuba Online Academy</p>
+</header>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="availability.html">Water Availability &amp; Usage</a>
+  <a href="conservation.html" class="active">Scarcity &amp; Conservation</a>
+</nav>
+
+<div class="main-content">
+
+  <div class="page-heading">
+    <h2>Water Scarcity, Pollution &amp; Conservation</h2>
+    <p>Exploring the causes of water scarcity in South Africa and the practical steps we can all take to help.</p>
+  </div>
+
+  <!-- Causes of Scarcity -->
+  <h2 class="section-title">Causes of Water Scarcity</h2>
+
+  <div class="info-block">
+    <h3>What is Causing South Africa's Water Crisis?</h3>
+    <p>
+      Water scarcity in South Africa is caused by a combination of factors that together
+      create a serious and growing problem. The country already receives low rainfall to begin with.
+      Climate change is making things worse by increasing temperatures and causing more frequent droughts,
+      which reduce the water supply even further. Pollution makes water unsafe to use. Population growth
+      means more people need water every day. Poor infrastructure, including leaking pipes, leads to
+      significant water losses before it even reaches homes. Water wastage by households, farms, and
+      industries adds to the problem. All of these factors combined make water scarcity one of
+      South Africa's most urgent challenges.
+    </p>
+    <p class="source">Source: World Wide Fund for Nature (WWF), 2024</p>
+  </div>
+
+  <div class="causes-grid">
+    <div class="cause-item">
+      <h4>&#9925; Low Rainfall</h4>
+      <p>South Africa receives far less rain than the global average, limiting water availability from the start.</p>
+    </div>
+    <div class="cause-item">
+      <h4>&#127777; Climate Change</h4>
+      <p>Rising temperatures and more frequent droughts are reducing river and dam levels significantly.</p>
+    </div>
+    <div class="cause-item">
+      <h4>&#9888; Pollution</h4>
+      <p>Rivers and dams contaminated by sewage, chemicals, and waste become unsafe for use.</p>
+    </div>
+    <div class="cause-item">
+      <h4>&#128101; Population Growth</h4>
+      <p>A growing population increases daily demand, putting pressure on an already limited supply.</p>
+    </div>
+    <div class="cause-item">
+      <h4>&#128295; Poor Infrastructure</h4>
+      <p>Leaking and broken pipes cause large volumes of treated water to be lost before reaching consumers.</p>
+    </div>
+    <div class="cause-item">
+      <h4>&#128683; Water Wastage</h4>
+      <p>Careless use of water by households, agriculture, and industries reduces the available supply for everyone.</p>
+    </div>
+  </div>
+
+  <!-- Climate Change -->
+  <h2 class="section-title">Climate Change and Water</h2>
+
+  <div class="img-block">
+    <img
+      src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Drought_in_South_Africa_%282016%29.jpg/1280px-Drought_in_South_Africa_%282016%29.jpg"
+      alt="Cracked dry land in South Africa showing the effects of severe drought"
+    >
+    <p>Severe drought conditions leave the land cracked and dry, drastically reducing water availability.</p>
+  </div>
+
+  <div class="info-block">
+    <h3>How Climate Change Affects Water Availability</h3>
+    <p>
+      Climate change causes higher temperatures, reduced rainfall, and more frequent droughts, all of which
+      directly reduce the amount of water available. As temperatures increase, more water evaporates
+      from rivers, dams, and soil, leaving less water for use. Changing weather patterns mean some
+      areas receive less rainfall than ever before. Droughts occur more often and last longer, causing
+      dam and river levels to drop significantly. This makes it increasingly difficult for South Africa
+      to maintain a stable and reliable water supply for households, farms, and industries.
+    </p>
+    <p class="source">Source: Council for Scientific and Industrial Research (CSIR), 2024</p>
+  </div>
+
+  <!-- Future Risks -->
+  <h2 class="section-title">What Happens If Nothing Changes?</h2>
+
+  <div class="warning-box">
+    <h3>&#9888; Future Warning</h3>
+    <p>
+      If current water usage continues without proper management, South Africa will face
+      more severe water shortages, stricter water restrictions, and worsening drought conditions.
+      Dams and rivers may not have enough water to supply everyone's needs, forcing the government
+      to introduce water rationing. Food production could be seriously affected if farms do not
+      have enough water to irrigate crops. It is clear that action must be taken now to protect
+      South Africa's water supply for future generations.
+    </p>
+  </div>
+
+  <div class="info-block">
+    <h3>Research Findings on Future Risks</h3>
+    <p>
+      Research shows that as more water is consumed daily without appropriate conservation measures,
+      the country's available water resources will steadily decrease. This will result in reduced
+      water availability for all users — households, agriculture, and industry alike. Droughts will
+      become more severe because there will be less water stored during dry periods. The findings
+      strongly indicate that a combination of individual behaviour change, government policy, and
+      improved infrastructure is required to secure South Africa's water future.
+    </p>
+    <p class="source">Source: World Wide Fund for Nature (WWF), 2024</p>
+  </div>
+
+  <!-- Conservation Tips -->
+  <h2 class="section-title">How to Save Water</h2>
+
+  <div class="img-block">
+    <img
+      src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Rainwater_harvesting.jpg/1280px-Rainwater_harvesting.jpg"
+      alt="Rainwater harvesting tank collecting water from rooftop gutters to be reused"
+    >
+    <p>Collecting rainwater is one of the simplest and most effective water-saving methods available.</p>
+  </div>
+
+  <p style="font-size:15px; line-height:1.7; margin-bottom:15px;">
+    Everyone has a role to play in saving water. Small actions at home and at school can make a
+    big difference when practised consistently. Here are the best ways to save water, recommended
+    by Rand Water:
+  </p>
+
+  <ul class="tips-list">
+    <li><strong>Fix leaking taps and pipes</strong> &mdash; Even a small leak can waste thousands of litres of water over time. Report and repair leaks immediately.</li>
+    <li><strong>Turn off taps when not in use</strong> &mdash; Switch off the tap while brushing teeth, soaping hands, or washing dishes. This simple habit saves litres every day.</li>
+    <li><strong>Take shorter showers</strong> &mdash; Replacing a long shower with a shorter one can save a significant amount of water compared to taking a bath.</li>
+    <li><strong>Collect rainwater</strong> &mdash; Use tanks or buckets to collect rainwater from rooftops and reuse it for watering plants, cleaning, or flushing toilets.</li>
+    <li><strong>Use water-efficient appliances</strong> &mdash; Choose washing machines and dishwashers that use less water per cycle, and only run them with full loads.</li>
+    <li><strong>Water plants early morning or late evening</strong> &mdash; Avoid watering during peak sunlight hours when most water evaporates before reaching plant roots.</li>
+    <li><strong>Reuse water where possible</strong> &mdash; Water used to wash vegetables or rinse dishes can be reused to water plants instead of being poured down the drain.</li>
+  </ul>
+
+  <p style="font-size:13px; color:#888; font-style:italic; margin-bottom:20px;">Source: Rand Water &mdash; Water Saving Tips, 2024</p>
+
+  <!-- Conclusion -->
+  <h2 class="section-title">Conclusion</h2>
+
+  <div class="conclusion-box">
+    <h3>Summary of Findings</h3>
+    <p>
+      South Africa faces a serious water crisis driven by low rainfall, a growing population,
+      climate change, and poor infrastructure. The country's average annual rainfall of only 464 mm —
+      well below the world average of 860 mm — means that water has always been a scarce and
+      precious resource.
+    </p>
+    <p>
+      Agriculture uses the largest share of water at 60%, while households consume 27% and
+      industry uses 13%. The average South African uses 237 litres of water per day,
+      which exceeds the global average and places additional strain on an already limited supply.
+    </p>
+    <p>
+      If water usage continues at current levels without proper conservation and improved
+      infrastructure, South Africa will face increasingly severe shortages, stricter restrictions,
+      and a diminished quality of life. It is therefore essential that every individual, community,
+      and industry takes responsibility for conserving water and using it wisely.
+    </p>
+  </div>
+
+  <!-- Bibliography -->
+  <h2 class="section-title">Bibliography</h2>
+  <div class="info-block">
+    <div class="ref-list">
+      <p>Council for Scientific and Industrial Research. (2024). <em>Climate Change Impact</em>. Retrieved from https://www.csir.co.za/</p>
+      <p>Department of Water and Sanitation. (2023). <em>Water Use Statistics</em>. Retrieved from https://www.dws.gov.za/</p>
+      <p>Department of Water and Sanitation. (2024). <em>Water Use Statistics</em>. Retrieved from https://www.dws.gov.za/</p>
+      <p>Food and Agriculture Organization. (2023). <em>Water and Agriculture</em>. Retrieved from https://www.fao.org/home/en/</p>
+      <p>Rand Water. (2024). <em>Water Saving Tips</em>. Retrieved from https://www.randwater.co.za/</p>
+      <p>South African Government. (2024). <em>Geography and Climate</em>. Retrieved from https://www.gov.za/about-sa/geography-and-climate</p>
+      <p>South African Government. (2024). <em>National Water Month</em>. Retrieved from https://www.gov.za/blog/national-water-month</p>
+      <p>South African Government. (2024). <em>Water and Sanitation</em>. Retrieved from https://www.gov.za/about-sa/water-affairs</p>
+      <p>World Bank Group. (2023). <em>South Africa Climate Data</em>. Retrieved from https://climateknowledgeportal.worldbank.org/country/south-africa</p>
+      <p>World Wide Fund for Nature. (2024). <em>Water Scarcity and Future Water Risks</em>. Retrieved from https://www.wwf.org.za/</p>
+    </div>
+  </div>
+
+  <div class="nav-buttons">
+    <a href="availability.html">&larr; Water Availability &amp; Usage</a>
+    <a href="index.html">Back to Home &rarr;</a>
+  </div>
+
+</div>
+
+<footer>
+  &copy; All Rights Reserved Fatimazahra Adamjee
+</footer>
+
+</body>
+</html>

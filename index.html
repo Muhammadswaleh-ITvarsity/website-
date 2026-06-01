@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Water as a Vital Resource in South Africa</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f0f8ff;
+      color: #1a2e40;
+    }
+
+    header {
+      background-color: #1a6ea8;
+      color: white;
+      padding: 20px 40px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 28px;
+      margin-bottom: 6px;
+    }
+
+    header p {
+      font-size: 14px;
+      opacity: 0.85;
+    }
+
+    nav {
+      background-color: #145a8c;
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      padding: 12px 20px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-size: 15px;
+      padding: 8px 20px;
+      border-radius: 4px;
+      background-color: #1a6ea8;
+      transition: background 0.2s;
+    }
+
+    nav a:hover, nav a.active {
+      background-color: #0e4a7a;
+    }
+
+    .hero {
+      background-color: #d6eaf8;
+      padding: 40px 40px 30px;
+      text-align: center;
+      border-bottom: 3px solid #1a6ea8;
+    }
+
+    .hero img {
+      width: 100%;
+      max-width: 700px;
+      height: 300px;
+      object-fit: cover;
+      border-radius: 8px;
+      margin-bottom: 20px;
+      border: 3px solid #1a6ea8;
+    }
+
+    .hero h2 {
+      font-size: 22px;
+      color: #1a6ea8;
+      margin-bottom: 12px;
+    }
+
+    .hero p {
+      font-size: 15px;
+      max-width: 750px;
+      margin: 0 auto;
+      line-height: 1.7;
+    }
+
+    .main-content {
+      max-width: 960px;
+      margin: 30px auto;
+      padding: 0 30px;
+    }
+
+    .section-title {
+      font-size: 20px;
+      color: #1a6ea8;
+      border-left: 5px solid #1a6ea8;
+      padding-left: 12px;
+      margin: 30px 0 15px;
+    }
+
+    .cards {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-bottom: 30px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 8px;
+      padding: 20px;
+      flex: 1;
+      min-width: 220px;
+      border: 1px solid #b3d4ec;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+    }
+
+    .card h3 {
+      font-size: 16px;
+      color: #1a6ea8;
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      font-size: 14px;
+      line-height: 1.6;
+      color: #333;
+    }
+
+    .stat-bar {
+      background: white;
+      border: 1px solid #b3d4ec;
+      border-radius: 8px;
+      padding: 20px 25px;
+      margin-bottom: 25px;
+    }
+
+    .stat-bar h3 {
+      font-size: 15px;
+      color: #333;
+      margin-bottom: 10px;
+    }
+
+    .bar-wrap {
+      background: #e0eef8;
+      border-radius: 20px;
+      height: 22px;
+      overflow: hidden;
+      margin-bottom: 6px;
+    }
+
+    .bar-fill {
+      height: 100%;
+      border-radius: 20px;
+      background-color: #1a6ea8;
+    }
+
+    .bar-label {
+      font-size: 13px;
+      color: #555;
+    }
+
+    .focus-box {
+      background: #1a6ea8;
+      color: white;
+      border-radius: 8px;
+      padding: 22px 28px;
+      margin: 20px 0 30px;
+      text-align: center;
+    }
+
+    .focus-box h3 {
+      font-size: 14px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      opacity: 0.8;
+      margin-bottom: 8px;
+    }
+
+    .focus-box p {
+      font-size: 18px;
+      font-style: italic;
+      line-height: 1.5;
+    }
+
+    .page-links {
+      display: flex;
+      gap: 15px;
+      margin: 30px 0;
+      flex-wrap: wrap;
+    }
+
+    .page-links a {
+      display: inline-block;
+      background-color: #1a6ea8;
+      color: white;
+      text-decoration: none;
+      padding: 12px 24px;
+      border-radius: 6px;
+      font-size: 15px;
+      transition: background 0.2s;
+    }
+
+    .page-links a:hover {
+      background-color: #0e4a7a;
+    }
+
+    footer {
+      background-color: #1a2e40;
+      color: #ccc;
+      text-align: center;
+      padding: 16px;
+      font-size: 13px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Water as a Vital Resource in South Africa</h1>
+  <p>A research report by Fatimazahra Adamjee &mdash; Grade 12 CAT PAT 2026 &mdash; Qurtuba Online Academy</p>
+</header>
+
+<nav>
+  <a href="index.html" class="active">Home</a>
+  <a href="availability.html">Water Availability &amp; Usage</a>
+  <a href="conservation.html">Scarcity &amp; Conservation</a>
+</nav>
+
+<div class="hero">
+  <img
+    src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Theewaterskloof_dam_2018.jpg/1280px-Theewaterskloof_dam_2018.jpg"
+    alt="Theewaterskloof Dam in South Africa showing low water levels"
+  >
+  <h2>South Africa's Water Crisis</h2>
+  <p>
+    Water is one of South Africa's most important and most threatened natural resources.
+    With an average annual rainfall of only 464 mm — far below the global average of 860 mm —
+    the country faces ongoing water scarcity that affects households, agriculture, and industry.
+    This website presents research findings on water availability, consumption, and conservation in South Africa.
+  </p>
+</div>
+
+<div class="main-content">
+
+  <div class="focus-box">
+    <h3>Focus Question</h3>
+    <p>"How has water availability and consumption in South Africa changed over time?"</p>
+  </div>
+
+  <h2 class="section-title">Background</h2>
+  <p style="font-size:15px; line-height:1.7; margin-bottom:20px;">
+    Water is essential for drinking, farming, industry, and everyday life. South Africa frequently experiences
+    water shortages because the country has a dry climate and rainfall is unevenly distributed across its
+    provinces. Some eastern regions receive adequate rainfall, while the western and central areas receive
+    very little. This imbalance makes managing water resources a major challenge for the country.
+  </p>
+
+  <h2 class="section-title">Key Facts at a Glance</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>&#127774; Average Annual Rainfall</h3>
+      <p>South Africa receives only <strong>464 mm</strong> per year, compared to the world average of <strong>860 mm</strong>. This places South Africa among the drier countries in the world.</p>
+    </div>
+    <div class="card">
+      <h3>&#128167; Daily Water Use Per Person</h3>
+      <p>The average South African uses approximately <strong>237 litres</strong> of water per day, which is higher than the global average of <strong>173 litres</strong> per day.</p>
+    </div>
+    <div class="card">
+      <h3>&#127807; Largest Water User</h3>
+      <p><strong>Agriculture</strong> uses about <strong>60%</strong> of South Africa's water, mainly for irrigation of crops and providing water to livestock in dry regions.</p>
+    </div>
+  </div>
+
+  <h2 class="section-title">How Water Is Used in South Africa</h2>
+
+  <div class="stat-bar">
+    <h3>Agriculture &mdash; 60%</h3>
+    <div class="bar-wrap"><div class="bar-fill" style="width:60%;"></div></div>
+    <p class="bar-label">Irrigation of crops and livestock watering — the single largest user of water in the country.</p>
+  </div>
+
+  <div class="stat-bar">
+    <h3>Households &mdash; 27%</h3>
+    <div class="bar-wrap"><div class="bar-fill" style="width:27%; background-color:#2e9ad0;"></div></div>
+    <p class="bar-label">Drinking, cooking, washing, bathing, and general household use.</p>
+  </div>
+
+  <div class="stat-bar">
+    <h3>Industry &mdash; 13%</h3>
+    <div class="bar-wrap"><div class="bar-fill" style="width:13%; background-color:#5bb8e8;"></div></div>
+    <p class="bar-label">Manufacturing, cooling machinery, and production of goods.</p>
+  </div>
+
+  <h2 class="section-title">About This Research</h2>
+  <p style="font-size:15px; line-height:1.7; margin-bottom:15px;">
+    This investigation was conducted by Fatimazahra Adamjee as part of the Grade 12 CAT PAT project for 2026.
+    The research explores water availability, water consumption patterns, and the challenges caused by water scarcity in
+    South Africa. Data was gathered from reliable government sources, international organisations, and local surveys.
+  </p>
+  <p style="font-size:15px; line-height:1.7; margin-bottom:25px;">
+    The target audience for this research includes <strong>learners, teachers</strong>, and anyone
+    interested in understanding how water is used and managed in South Africa.
+  </p>
+
+  <div class="page-links">
+    <a href="availability.html">Explore Water Availability &amp; Usage &rarr;</a>
+    <a href="conservation.html">Learn About Scarcity &amp; Conservation &rarr;</a>
+  </div>
+
+</div>
+
+<footer>
+  &copy; All Rights Reserved Fatimazahra Adamjee
+</footer>
+
+</body>
+</html>

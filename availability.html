@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Water Availability &amp; Usage | South Africa Water Resources</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f0f8ff;
+      color: #1a2e40;
+    }
+
+    header {
+      background-color: #1a6ea8;
+      color: white;
+      padding: 20px 40px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 28px;
+      margin-bottom: 6px;
+    }
+
+    header p {
+      font-size: 14px;
+      opacity: 0.85;
+    }
+
+    nav {
+      background-color: #145a8c;
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      padding: 12px 20px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-size: 15px;
+      padding: 8px 20px;
+      border-radius: 4px;
+      background-color: #1a6ea8;
+      transition: background 0.2s;
+    }
+
+    nav a:hover, nav a.active {
+      background-color: #0e4a7a;
+    }
+
+    .main-content {
+      max-width: 960px;
+      margin: 30px auto;
+      padding: 0 30px;
+    }
+
+    .page-heading {
+      background-color: #d6eaf8;
+      border-left: 6px solid #1a6ea8;
+      border-radius: 0 8px 8px 0;
+      padding: 18px 24px;
+      margin-bottom: 30px;
+    }
+
+    .page-heading h2 {
+      font-size: 22px;
+      color: #1a6ea8;
+      margin-bottom: 5px;
+    }
+
+    .page-heading p {
+      font-size: 14px;
+      color: #555;
+    }
+
+    .section-title {
+      font-size: 20px;
+      color: #1a6ea8;
+      border-left: 5px solid #1a6ea8;
+      padding-left: 12px;
+      margin: 30px 0 15px;
+    }
+
+    .info-block {
+      background: white;
+      border: 1px solid #b3d4ec;
+      border-radius: 8px;
+      padding: 22px 25px;
+      margin-bottom: 22px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    }
+
+    .info-block h3 {
+      font-size: 17px;
+      color: #1a6ea8;
+      margin-bottom: 10px;
+    }
+
+    .info-block p {
+      font-size: 15px;
+      line-height: 1.7;
+      color: #333;
+    }
+
+    .info-block .source {
+      font-size: 12px;
+      color: #888;
+      margin-top: 10px;
+      font-style: italic;
+    }
+
+    .two-col {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-bottom: 22px;
+    }
+
+    .two-col .info-block {
+      flex: 1;
+      min-width: 240px;
+      margin-bottom: 0;
+    }
+
+    .img-block {
+      text-align: center;
+      margin: 25px 0;
+    }
+
+    .img-block img {
+      width: 100%;
+      max-width: 680px;
+      height: 280px;
+      object-fit: cover;
+      border-radius: 8px;
+      border: 3px solid #1a6ea8;
+    }
+
+    .img-block p {
+      font-size: 13px;
+      color: #666;
+      margin-top: 8px;
+      font-style: italic;
+    }
+
+    .highlight-box {
+      background: #1a6ea8;
+      color: white;
+      border-radius: 8px;
+      padding: 20px 25px;
+      margin: 25px 0;
+    }
+
+    .highlight-box h3 {
+      font-size: 15px;
+      margin-bottom: 8px;
+      opacity: 0.85;
+      letter-spacing: 0.5px;
+    }
+
+    .highlight-box p {
+      font-size: 15px;
+      line-height: 1.6;
+    }
+
+    .nav-buttons {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 35px 0 20px;
+    }
+
+    .nav-buttons a {
+      display: inline-block;
+      background-color: #1a6ea8;
+      color: white;
+      text-decoration: none;
+      padding: 12px 22px;
+      border-radius: 6px;
+      font-size: 15px;
+      transition: background 0.2s;
+    }
+
+    .nav-buttons a:hover {
+      background-color: #0e4a7a;
+    }
+
+    footer {
+      background-color: #1a2e40;
+      color: #ccc;
+      text-align: center;
+      padding: 16px;
+      font-size: 13px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Water as a Vital Resource in South Africa</h1>
+  <p>A research report by Fatimazahra Adamjee &mdash; Grade 12 CAT PAT 2026 &mdash; Qurtuba Online Academy</p>
+</header>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="availability.html" class="active">Water Availability &amp; Usage</a>
+  <a href="conservation.html">Scarcity &amp; Conservation</a>
+</nav>
+
+<div class="main-content">
+
+  <div class="page-heading">
+    <h2>Water Availability &amp; Usage in South Africa</h2>
+    <p>Understanding where South Africa's water comes from and how it is used across different sectors.</p>
+  </div>
+
+  <!-- Section 1: Availability -->
+  <h2 class="section-title">Water Availability and Sources</h2>
+
+  <div class="info-block">
+    <h3>Average Annual Rainfall</h3>
+    <p>
+      South Africa has an average annual rainfall of about <strong>464 mm</strong>, which is significantly lower
+      than the world average of approximately <strong>860 mm</strong>. Because of this, South Africa is considered
+      a dry country. Rainfall is not distributed equally across the country — the eastern parts generally receive
+      more rain, while the western and central regions receive much less. This uneven distribution makes water
+      management very difficult. The country frequently experiences droughts and water shortages, meaning water
+      must be used carefully to ensure there is enough for people, farming, and other important uses.
+    </p>
+    <p class="source">Source: South African Government &mdash; Geography and Climate, 2024</p>
+  </div>
+
+  <div class="img-block">
+    <img
+      src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Gariep_Dam_1.jpg/1280px-Gariep_Dam_1.jpg"
+      alt="Gariep Dam, the largest dam in South Africa, an important water storage resource"
+    >
+    <p>Gariep Dam &mdash; the largest dam in South Africa and a key water storage resource.</p>
+  </div>
+
+  <div class="info-block">
+    <h3>Main Sources of Water</h3>
+    <p>
+      South Africa's main water sources include rivers, dams, rainfall, underground water (groundwater),
+      and water transfer schemes such as the <strong>Lesotho Highlands Water Project</strong>.
+      Rivers and dams store and supply water to many cities, towns, and farms. Rainfall is the primary
+      natural source as it fills rivers, dams, and underground water supplies. Groundwater is especially
+      important in rural areas where dams and rivers are limited. Water transfer schemes move water from
+      water-rich areas to water-scarce areas, making the Lesotho Highlands Water Project one of the
+      most critical infrastructure projects in the region.
+    </p>
+    <p class="source">Source: Department of Water and Sanitation, 2024</p>
+  </div>
+
+  <div class="two-col">
+    <div class="info-block">
+      <h3>&#127826; Highest Rainfall Provinces</h3>
+      <p>
+        <strong>KwaZulu-Natal</strong> and <strong>Mpumalanga</strong> receive the highest rainfall in South Africa.
+        Located in the eastern parts of the country, these provinces have wetter climates that support
+        farming, rivers, and dams.
+      </p>
+      <p class="source">Source: World Bank Group Climate Portal, 2023</p>
+    </div>
+    <div class="info-block">
+      <h3>&#127770; Lowest Rainfall Province</h3>
+      <p>
+        The <strong>Northern Cape</strong> is South Africa's driest province. Its large desert areas and very
+        low rainfall mean that communities there rely heavily on rivers, groundwater, and careful
+        water management to meet their needs.
+      </p>
+      <p class="source">Source: World Bank Group Climate Portal, 2023</p>
+    </div>
+  </div>
+
+  <!-- Section 2: Consumption -->
+  <h2 class="section-title">Water Consumption and Usage</h2>
+
+  <div class="highlight-box">
+    <h3>Did You Know?</h3>
+    <p>
+      The average South African uses about <strong>237 litres</strong> of water per day — well above
+      the global average of <strong>173 litres</strong>. In a water-scarce country, this high consumption
+      rate places serious strain on water resources.
+    </p>
+  </div>
+
+  <div class="info-block">
+    <h3>Household Water Use</h3>
+    <p>
+      Households account for about <strong>27%</strong> of South Africa's total water consumption.
+      Water is used every day for drinking, cooking, washing, cleaning, bathing, and watering
+      gardens. Because water is used for so many daily activities, individual usage can add up
+      quickly. This is why it is important for households to be conscious of how much water
+      they use and to avoid unnecessary waste.
+    </p>
+    <p class="source">Source: Department of Water and Sanitation &mdash; National Water Month, 2024</p>
+  </div>
+
+  <div class="img-block">
+    <img
+      src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Irrigation_sprinkler.jpg/1280px-Irrigation_sprinkler.jpg"
+      alt="Agricultural irrigation sprinkler system watering crops in South Africa"
+    >
+    <p>Agricultural irrigation systems account for the majority of South Africa's water usage.</p>
+  </div>
+
+  <div class="info-block">
+    <h3>Agriculture: The Biggest Water User</h3>
+    <p>
+      Agriculture uses approximately <strong>60%</strong> of South Africa's water, making it the
+      dominant consumer. Farmers rely heavily on irrigation systems because rainfall is often insufficient
+      to support crop growth, especially in drier regions. Livestock farming also requires a significant
+      daily water supply. Because agriculture depends so heavily on water, it is essential for farmers
+      to adopt efficient irrigation methods to prevent wastage and ensure enough water remains available
+      for other uses.
+    </p>
+    <p class="source">Source: Food and Agriculture Organization (FAO), 2023; Department of Water and Sanitation, 2023</p>
+  </div>
+
+  <div class="info-block">
+    <h3>Industry Water Use</h3>
+    <p>
+      Industry accounts for about <strong>13%</strong> of South Africa's water consumption.
+      Industrial uses include manufacturing processes, cooling machinery, and the production of goods.
+      While industry uses the smallest share, it is still important that industrial users manage
+      and reduce their water consumption to help protect the country's limited water supply.
+    </p>
+    <p class="source">Source: Department of Water and Sanitation, 2023</p>
+  </div>
+
+  <!-- Discussion -->
+  <h2 class="section-title">Discussion</h2>
+
+  <div class="info-block">
+    <h3>Local Findings</h3>
+    <p>
+      Research confirms that South Africa is a water-scarce country, with a national average annual
+      rainfall of only 464 mm compared to the global average of 860 mm. This low rainfall leads to
+      frequent water scarcity across many provinces. The country relies heavily on surface water from
+      rivers and dams, as well as groundwater and international water transfer schemes like the
+      Lesotho Highlands Water Project. Managing these limited water supplies is a significant
+      challenge for government and municipalities.
+    </p>
+    <p style="margin-top:10px;">
+      National water demand continues to grow due to population growth and urbanisation.
+      South Africans use more water per day than the global average, which places enormous strain
+      on already failing infrastructure. Survey data from local communities shows that most households
+      do not actively practise water conservation, with many admitting to leaving taps running or
+      watering gardens at peak sun hours — further contributing to water loss.
+    </p>
+  </div>
+
+  <div class="nav-buttons">
+    <a href="index.html">&larr; Back to Home</a>
+    <a href="conservation.html">Scarcity &amp; Conservation &rarr;</a>
+  </div>
+
+</div>
+
+<footer>
+  &copy; All Rights Reserved Fatimazahra Adamjee
+</footer>
+
+</body>
+</html>
